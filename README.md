@@ -10,17 +10,17 @@ __Control Powered Up motors and lights from an `@Observable` Swift interface__
 
 | [88012&nbsp;Hub](https://www.lego.com/product/technic-hub-88012) | [88009&nbsp;Hub](https://www.lego.com/product/hub-88009) |
 | --- | --- |
-| ![](docs/technic-hub-88012.png) | ![](docs/hub-88009.png) |
+| ![](https://toddheasley.github.io/p-func/technic-hub-88012.png) | ![](https://toddheasley.github.io/p-func/hub-88009.png) |
 
 ### Supported Attachments
 
 | [88011&nbsp;Train&nbsp;Motor](https://www.lego.com/product/train-motor-88011) | [88013&nbsp;Large&nbsp;Motor](https://www.lego.com/product/technic-large-motor-88013) |
 | --- | --- |
-| ![](docs/train-motor-88011.png) | ![](docs/technic-large-motor-88013.png) |
+| ![](https://toddheasley.github.io/p-func/train-motor-88011.png) | ![](https://toddheasley.github.io/p-func/technic-large-motor-88013.png) |
 
 | [45303&nbsp;Motor](https://www.lego.com/product/simple-medium-linear-motor-45303) | [88005&nbsp;Light](https://www.lego.com/product/light-88005) |
 | --- | --- |
-| ![](docs/simple-medium-linear-motor-45303.png) | ![](docs/light-88005.png) |
+| ![](https://toddheasley.github.io/p-func/simple-medium-linear-motor-45303.png) | ![](https://toddheasley.github.io/p-func/light-88005.png) |
 
 ### Supported Platforms
 
@@ -34,7 +34,7 @@ Enable Bluetooth in app entitlements:
 
 | macOS | iOS, visionOS |
 | --- | --- |
-| ![](docs/entitlements-app-sandbox.png) | ![](docs/entitlements-background-modes.png) |
+| ![](https://toddheasley.github.io/p-func/entitlements-app-sandbox.png) | ![](https://toddheasley.github.io/p-func/entitlements-background-modes.png) |
 
 ### Connect Hubs
 
